@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.log
+nohup.out
+*.nc
+*.grib
+*.zip
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
